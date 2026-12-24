@@ -5,7 +5,6 @@
 ## 在线访问
 
 - **GitHub Pages**：https://class0806.github.io/noel/
-- **jsDelivr CDN**（国内更快）：https://cdn.jsdelivr.net/gh/Class0806/noel@main/index.html
 
 ## 玩法
 
